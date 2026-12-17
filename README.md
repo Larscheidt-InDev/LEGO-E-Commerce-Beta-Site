@@ -25,33 +25,19 @@ The store does one job well: it takes a shopper from "I want that set" to a fini
 | Software | Needed for | Notes |
 | --- | --- | --- |
 | A web browser | Running and using the store | Tested in Chrome (Chromium). Current Edge, Firefox, and Safari should also work. |
-| Python 3 | Serving the files on your computer | Tested with Python 3.12. No Python packages are needed. |
 
 No database, Node.js, build step, or API key is needed. The page loads Inter and Outfit from Google Fonts when online and falls back to system fonts offline. The logo, banner photo, and product photos are stored in the project folder.
 
 ## Installation
 
-There are no packages or build tools to install. You only need the project files and Python 3.
+There are no packages or build tools to install. You only need the project files and a capable web browser
 
 1. Download the project folder (or clone the repository).
-2. Open a terminal in the project folder. This is the folder that contains `index.html`.
-3. Check that Python 3 is available (optional): run `python3 --version`.
+2. Double click `index.html` to open the website locally on your computer
 
 ## How to run the application
 
-From the project folder, start Python's built-in web server:
-
-```bash
-python3 -m http.server 3000
-```
-
-Then open <http://localhost:3000> in your browser.
-
-- On Windows, use `py -m http.server 3000` if `python3` is not found.
-- Press `Ctrl+C` in the terminal to stop the server.
-- To use another port, change `3000` to a free port number.
-- You can also serve the folder with the "Live Server" extension in VS Code or any static web server.
-- Opening `index.html` directly by double-click mostly works, but a local server is recommended.
+- Opening `index.html` directly by double-click should completely work. No other service or software should be needed other than a web browser.
 
 ## How to use the demo
 
@@ -107,20 +93,10 @@ All screenshots are in [`docs/screenshots/`](docs/screenshots/).
 │   ├── lego-bricks.jpg        Banner photo (Wikimedia Commons, CC BY-SA 2.0)
 │   └── sets/                  Official product photos named by set number
 ├── docs/
-│   ├── Prototype-Documentation.pdf
-│   ├── Prototype-Documentation.docx
 │   └── screenshots/           Nine screenshots used in the documentation
 └── README.md
 ```
 
-## Documentation
-
-- [Prototype-Documentation.pdf](docs/Prototype-Documentation.pdf) — read-only version for submission.
-- [Prototype-Documentation.docx](docs/Prototype-Documentation.docx) — editable version.
-
-The document covers the Project Overview, Features Implemented, Planned Future Features, Security Features, Challenges, Reflection, Screenshots, and a short run guide.
-
-The file `LEGO-Demo-Store-Submission.zip` in the project root bundles the application, README, documentation, and screenshots for upload to GitHub or a course drop box.
 
 ## Credits and disclaimer
 
