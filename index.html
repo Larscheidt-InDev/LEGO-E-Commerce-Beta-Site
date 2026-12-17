@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEGO® Sets — Demo Store</title>
+  <meta name="description" content="A fan-made demo shop for LEGO® sets. Browse the catalog, add sets to your cart, and place a test order.">
+  <meta name="theme-color" content="#ffd500">
+  <link rel="icon" type="image/svg+xml" href="assets/lego-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="site-header">
+    <div class="promo-bar">
+      <div class="wrap promo-inner">
+        <p><strong>Free shipping</strong> over $75 · Demo store, no real payments</p>
+        <span class="promo-badge">Beta 1.0</span>
+      </div>
+    </div>
+
+    <div class="wrap header-main">
+      <a class="brand" href="#/shop" aria-label="LEGO Sets home">
+        <img class="lego-logo" src="assets/lego-logo.svg" alt="LEGO logo" width="44" height="44">
+        <span class="brand-name">Sets</span>
+      </a>
+
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="search-input">Search sets</label>
+        <input id="search-input" type="search" placeholder="Search sets, themes, pieces…" autocomplete="off">
+        <button class="search-btn" type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+        </button>
+      </form>
+
+      <a class="header-link cart-link" href="#/cart">
+        <span class="cart-icon-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21 8H6"></path><circle cx="10" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle></svg>
+          <span class="cart-count is-empty" id="cart-count">0</span>
+        </span>
+        <span class="cart-text">Cart</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo-img" src="assets/lego-logo.svg" alt="LEGO logo" width="40" height="40">
+        <span>Sets</span>
+      </div>
+      <p>Demo shop prototype. Prices and stock are sample data. No payment is taken and no order is shipped.</p>
+      <p>LEGO® is a trademark of the LEGO Group. This fan-made demo is for a class project and is not sponsored by or linked to the LEGO Group.</p>
+      <p>Hero photo: <a href="https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg" target="_blank" rel="noopener">“Lego Color Bricks”</a> by Alan Chia, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>.</p>
+      <p>Product photos and the LEGO logo belong to the LEGO Group. This non-commercial demo uses them for a class project.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
